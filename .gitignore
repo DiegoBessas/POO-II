@@ -1,0 +1,33 @@
+# Arquivos compilados e saídas de build
+*.class
+out/
+bin/
+target/
+build/
+
+# Binários e caches de build (Gradle/Maven); o wrapper é recriado com `gradle wrapper`
+*.jar
+.gradle/
+
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/
+.vscode/
+
+# Segredos e configurações locais
+.env
+*.env
+
+# Logs e temporários
+*.log
+*.tmp
+~$*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
