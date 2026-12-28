@@ -1,0 +1,4 @@
+extends Thread: cria uma classe que herda o comportamento de Thread.
+run(): contém as instruções que serão executadas pela thread.
+start(): cria uma nova thread de execução e chama run() automaticamente.
+Se você chamar run() diretamente, o código será executado na thread principal, sem criar uma nova thread.
